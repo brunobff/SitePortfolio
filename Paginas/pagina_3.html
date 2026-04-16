@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">   
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" type="image/x-icon" href="https://images.squarespace-cdn.com/content/v1/5ed52827541a915be69dc593/1591028705736-WHITWYYBURGH9SD5F578/favicon.ico?format=100w">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>BFF-DEV_</title>
+</head>
+<body>
+
+    <header>
+       
+        <div class="cabecalho">
+
+            <img class="logo" src="../Imagens\ChatGPT Image 12 de abr. de 2026, 09_45_58.png" alt="Logo">
+  
+            <nav class="navegacao">
+                <ul class="navegacao-barra">
+                    <li class="navegacao_barra_botao">
+                        <a href="../index.html">Home</a>
+                    </li>
+                    <li class="navegacao_barra_botao">
+                        <a href="pagina_2.html">Currículo</a>
+                    </li>
+                    <li class="navegacao_barra_botao">
+                        <a href="pagina_3.html">placeholder</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="pesquisar">
+                placeholder
+            </div>
+
+        </div>
+
+    </header>
+
+    <h1 class="Texto-Separador_1">
+            Texto placeholder
+    </h1>
+
+    <section class="container_telefone">
+
+        <form action="arquivo.sql" method="post" class="telefone">
+
+            <input name="Nome" type="text" placeholder="Nome"/>
+ 
+            <input name="Telefone" type="tel" placeholder="Telefone" maxlength="14" />
+    
+            <input name="Senha" type="password" placeholder="Senha" />
+   
+            <input name="E-mail" type="email" placeholder="E-mail" />
+            
+        </form>
+
+    </section>
+
+    <h3>Cadastro para Curso de Web Design</h3>
+
+    <form action="/enviar-dados" method="POST">
+        
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <div class="form-group">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="senha">Crie uma Senha:</label>
+                <input type="password" id="senha" name="senha" required>
+            </div>
+
+            <div class="form-group">
+                <label for="nascimento">Data de Nascimento:</label>
+                <input type="date" id="nascimento" name="nascimento">
+            </div>
+
+            <div class="form-group">
+                <label for="idade">Idade:</label>
+                <input type="number" id="idade" name="idade" min="10" max="100">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferências do Curso</legend>
+
+            <div class="form-group">
+                <label>Turno de Preferência:</label>
+                <input type="radio" id="turno_manha" name="turno" value="manha">
+                <label for="turno_manha" class="inline-label">Manhã</label>
+                
+                <input type="radio" id="turno_tarde" name="turno" value="tarde">
+                <label for="turno_tarde" class="inline-label">Tarde</label>
+                
+                <input type="radio" id="turno_noite" name="turno" value="noite">
+                <label for="turno_noite" class="inline-label">Noite</label>
+            </div>
+
+            <div class="form-group">
+                <label for="estado">Estado de Residência:</label>
+                <select id="estado" name="estado">
+                    <option value="">Selecione...</option>
+                    <option value="SP">São Paulo</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="MG">Minas Gerais</option>
+                    <option value="Outro">Outro</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Linguagens de interesse (marque várias):</label>
+                <input type="checkbox" id="lang_html" name="linguagens" value="html">
+                <label for="lang_html" class="inline-label">HTML</label>
+                
+                <input type="checkbox" id="lang_css" name="linguagens" value="css">
+                <label for="lang_css" class="inline-label">CSS</label>
+                
+                <input type="checkbox" id="lang_js" name="linguagens" value="javascript">
+                <label for="lang_js" class="inline-label">JavaScript</label>
+            </div>
+
+            <div class="form-group">
+                <label for="mensagem">Por que você quer fazer este curso?</label>
+                <textarea id="mensagem" name="mensagem" rows="4" cols="50"></textarea>
+            </div>
+
+            <div class="form-group">
+                <input type="checkbox" id="termos" name="termos" required>
+                <label for="termos" class="inline-label"><strong>Eu concordo com os Termos e Condições (Obrigatório)</strong></label>
+            </div>
+        </fieldset>
+
+        <div class="form-group">
+            <button type="submit">Enviar Cadastro</button>
+            
+            <button type="reset">Limpar Formulário</button>
+        </div>
+
+    </form>
+
+    <h3>Frutas</h3>
+    <ul>
+        <li>Maçã</li>
+        <li>Banana</li>
+        <li>Laranja</li>
+        <li>Morango</li>
+        <li>Uva</li>
+        <li>Abacaxi</li>
+    </ul>
+
+    <h3>Planetas do Sistema Solar</h3>
+    <ol>
+        <li>Mercúrio</li>
+        <li>Vênus</li>
+        <li>Terra</li>
+        <li>Marte</li>
+        <li>Júpiter</li>
+        <li>Saturno</li>
+    </ol>
+
+    <h3>Linguagens de Programação</h3>
+    <ul>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>Java</li>
+        <li>C++</li>
+        <li>Ruby</li>
+        <li>PHP</li>
+    </ul>
+
+    <br>
+
+    <h3>Tabela 1: Lista de Preços (Simples)</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Produto</th>
+                    <th>Categoria</th>
+                    <th>Preço</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Monitor</td>
+                    <td>Eletrônicos</td>
+                    <td>R$ 800,00</td>
+                </tr>
+                <tr>
+                    <td>Teclado</td>
+                    <td>Periféricos</td>
+                    <td>R$ 150,00</td>
+                </tr>
+                <tr>
+                    <td>Mouse</td>
+                    <td>Periféricos</td>
+                    <td>R$ 80,00</td>
+                </tr>
+            </tbody>
+        </table>
+
+        
+<h3>Tabela 2: Horário de Aulas (Complexa)</h3>
+    <table>
+        <thead>
+            <tr>
+                <th colspan="3" style="text-align: center;">Cronograma Semanal</th>
+            </tr>
+            <tr>
+                <th>Horário</th>
+                <th>Segunda-feira</th>
+                <th>Terça-feira</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>08:00 - 10:00</td>
+                <td rowspan="2">Matemática</td>
+                <td>História</td>
+            </tr>
+            <tr>
+                <td>10:00 - 12:00</td>
+                <td>Geografia</td>
+            </tr>
+            <tr>
+                <td colspan="3" style="text-align: center; background-color: #eee;">Intervalo para Almoço</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <footer>
+        <div class="footer-texto">
+            <p>FEITO POR: BRUNO FELIPE</p>
+        </div>
+        
+        <a href="./pagina_2.html"><img class="footer-logo" src="../Imagens\ChatGPT Image 12 de abr. de 2026, 09_45_58.png" alt="Logo"></a>
+    </footer>
+
+</body>
+</html>

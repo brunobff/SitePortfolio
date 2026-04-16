@@ -1,0 +1,178 @@
+* {  
+    margin: 0;  
+    padding: 0;  
+    box-sizing: border-box; /* Ensures padding/margin don't break layouts */
+}
+
+
+
+body{
+    background-color: #000000;
+    color: #FFFFFF;
+    font-family: 'Rajdhani';
+}
+
+header{
+    padding: 1%;
+    margin: 20px 500px 0px 500px;
+    border: #FFFFFF solid 1px;
+}
+
+.navegacao{
+    font-size: 30px;
+}
+
+.cabecalho{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid white ;
+}
+
+.logo{
+    width: 20%;
+    height: 15%;
+    border: solid white 1px;
+}
+
+.navegacao-barra{
+    border: solid white 1px;
+    display: flex;
+    gap: 10px;
+    font-size: 100%;
+}
+
+.navegacao_barra_botao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navegacao_barra_botao:hover{
+    color: 	#C0C0C0;
+}
+
+.pesquisar{
+    border: solid white 1px;
+}
+
+.conteudo_principal{
+    background-color: #07070a;
+    justify-content: center;
+    /*border: solid #FFFFFF 1px;*/
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.Texto-Separador_1{
+  
+    font-size: 56px;
+    font-weight: 300;
+    width: 100%;
+    text-align: center;
+    background-color: #7c19ff !important;
+    border-radius: 15% 0% 30% 0%;
+}
+
+/* .divisor{
+    background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMTVweCIgdmlld0JveD0iMCAwIDEyODAgMTQwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxnIGZpbGw9IiM3QzE5RkUiPjxwYXRoIGQ9Ik0wIDB2MTQwaDEyODBMMCAweiIgZmlsbC1vcGFjaXR5PSIuNSIvPjxwYXRoIGQ9Ik0wIDQydjk4aDEyODBMMCA0MnoiLz48L2c+PC9zdmc+);
+    height: 200px;
+    width: 100%;
+}*/
+
+.texto_2{
+    font-size: 56px;
+    font-weight: 300;
+    width: 100%;
+    text-align: center;
+    background-color: #7c19ff !important;
+    border-radius: 15% 0% 30% 0%;
+}
+
+.Texto-Imagem_1{
+    margin: 100px auto;
+    width: 75%;
+    border: 1px solid white ;
+}
+
+.Texto-Imagem_1_1{
+    font-weight: bold;
+}
+
+.Texto-Imagem_1_2{
+    text-decoration: underline;
+}
+
+.Texto-Imagem_1_3{
+    font-style: italic;
+}
+
+.Texto-Imagem_1_4{
+    font-weight: bold;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.video{
+
+}
+
+.Texto-Imagem_2{
+    display: grid;
+    grid-template-columns: auto auto;
+    border: 1px solid white;
+    margin: 10px 400px 10px 400px;
+    gap: 10px;
+}
+
+.Texto-Imagem_2 div img{
+    width: auto;
+    height: 50%;
+}
+
+/*
+Listas
+*/
+
+.container_telefone{ 
+    border: solid #FFFFFF 1px;
+    display: flex;
+    padding: 10px;
+    margin: 50px 550px 0px 550px;   
+}
+
+/* EXCLUIR */
+.telefone{
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    gap: 5px;
+    justify-content: center;
+    width: 100%;
+}
+
+/*FOOTER*/
+
+footer{
+    background-size: 100% auto;
+    background-image: url("https://nightdivestudios.com/wp-content/uploads/2024/07/NDS-Games-background-physiographic-ocean-floor-4.jpg");
+}
+
+.footer-logo{
+    margin-left: 40px;
+    border: solid white 1px;
+    width: 15%;
+    height: 15%;
+}
+
+.footer-texto{
+    border: solid white 1px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+}
